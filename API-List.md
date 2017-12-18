@@ -1,5 +1,5 @@
 API List (in alphabetical order)
-* cloneObj - does deep cloning of JavaScript object or array
+* [cloneObj](https://github.com/OrvilleChomer/orvObjLib/wiki/cloneObj()--:--Deep-Cloning) - does deep cloning of JavaScript object or array
 * deserializeObj - deserializes a serialized object
 * deserializeJsonString
 * loadObjFromDb load an object from an indexedDb   **Not Implemented Yet**
