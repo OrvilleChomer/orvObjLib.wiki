@@ -1,6 +1,6 @@
 API List (in alphabetical order)
-* cloneObj
-* deserializeObj
+* cloneObj - does deep cloning of JavaScript object or array
+* deserializeObj - deserializes a serialized object
 * deserializeJsonString
 * loadObjFromDb
 * merge
