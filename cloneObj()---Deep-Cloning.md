@@ -1,3 +1,5 @@
 This method does a deep cloning of JavaScript object or array.
 
-`var orvObjLib = new OrvObjLib();`
+**Code Example #1**
+`var orvObjLib = new OrvObjLib(); // instantiate library object
+ var newObj = orvObjLib.cloneObj(existingObj);`
