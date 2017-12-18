@@ -3,6 +3,8 @@ This method does a deep cloning of JavaScript object or array.
 Note that any properties or array elements that contain a DOM item will not be 
 copied.
 
+Also note that if you try to clone an actual DOM element, it will fail!
+
 **Code Example #1** 
     
     /*******************************************************************
