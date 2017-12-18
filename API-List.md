@@ -5,9 +5,9 @@ API List (in alphabetical order)
 * loadObjFromDb
 * merge  - merge values in one complex object into another complex object **Not Implemented Yet**
 * parse  - pass in the JSON from a serialized object, and get back out a copy of the original object/array that was serialized
-* saveObjToDb - save an object to indexedDb with a key **Not Implemented Yet**
+* saveObjToDb - save an object to indexedDb with a key   **Not Implemented Yet**
 * serializeObj - takes an input of a Js Object/Array and creates a serialized object
-* setDbName - Overrides default indexedDb name
+* setDbName - Overrides default indexedDb name   **Not Implemented Yet**
 * setCopyMethods - Sets a flag for whether or not you want to copy an object's methods
-* sortArrayOfObjects - Sorts an array of objects based on the values  of the objects' properties
+* sortArrayOfObjects - Sorts an array of objects based on the values  of the objects' properties   **Not Implemented Yet**
 * stringify - takes an input object/array... serializes it... and then stringifies the serialized object.
