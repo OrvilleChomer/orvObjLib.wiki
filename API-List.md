@@ -2,7 +2,7 @@ API List (in alphabetical order)
 * cloneObj - does deep cloning of JavaScript object or array
 * deserializeObj - deserializes a serialized object
 * deserializeJsonString
-* loadObjFromDb
+* loadObjFromDb load an object from an indexedDb   **Not Implemented Yet**
 * merge  - merge values in one complex object into another complex object **Not Implemented Yet**
 * parse  - pass in the JSON from a serialized object, and get back out a copy of the original object/array that was serialized
 * saveObjToDb - save an object to indexedDb with a key   **Not Implemented Yet**
