@@ -33,3 +33,6 @@ If you _want_ to serialize the methods too, you can use this method _before_ ser
 
     newObj1.demoMethod("Orville");  // will run method since it WAS copied over
     newObj2.demoMethod("Orville");  // will throw an error because method was NOT copied over!
+
+
+Back to [API List](https://github.com/OrvilleChomer/orvObjLib/wiki/API-List)
