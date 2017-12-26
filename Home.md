@@ -17,7 +17,7 @@ It does, if there is no _circular references_, if there are no multiple properti
 When you serialize a JavaScript object or array with this library, it creates a new JavaScript object that we call the "serialized" object. Here's a few things about this object:
 * It has a special format.
 * It contains meta data about the serialization process (like the start time, end time, and total time to process).
-* It contains shameless promotion values in the xxxxx property!
+* It contains shameless promotion values in the _shameless_ property!
 * Most importantly, it contains an indexed array which contains command objects which can be used to recreate a copy of the original object!
 * Finally, this object is formatted in such a way that we can use: JSON.stringify() on it without any problems!
 
