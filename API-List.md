@@ -8,6 +8,6 @@ API List (in alphabetical order)
 * saveObjToDb - save an object to indexedDb with a key   **Not Implemented Yet**
 * [serializeObj](https://github.com/OrvilleChomer/orvObjLib/wiki/serializeObj()-:-takes-an-input-of-a-Js-Object-Array-and-creates-a-serialized-object) - takes an input of a Js Object/Array and creates a serialized object
 * setDbName - Overrides default indexedDb name   **Not Implemented Yet**
-* setCopyMethods - Sets a flag for whether or not you want to copy an object's methods
+* [setCopyMethods](https://github.com/OrvilleChomer/orvObjLib/wiki/setCopyMethods()-:-Sets-a-flag-for-whether-or-not-you-want-to-copy-an-object's-methods) - Sets a flag for whether or not you want to copy an object's methods
 * sortArrayOfObjects - Sorts an array of objects based on the values  of the objects' properties   **Not Implemented Yet**
 * [stringify](https://github.com/OrvilleChomer/orvObjLib/wiki/stringify()-:-Take-JS-Object-or-Array-and-Stringify-it-(even-with-circular-references)) - takes an input object/array... serializes it... and then stringifies the serialized object.
