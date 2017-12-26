@@ -1,6 +1,6 @@
 This method works just like JSON.stringify(). With one exception though: It WORKS on objects and arrays that contain circular references!
 
-Note that the JSON this generates cannot simply be passed into the JSON.parse() method and be expected to work! You will need to use this library's parse() method instead!
+Note that the JSON string this generates cannot simply be passed into the JSON.parse() method and be expected to work! You will need to use this library's parse() method instead!
 
     var orvObjLib = new OrvObjLib();
     var sJSON = orvObjLib.stringify(existingObj);
