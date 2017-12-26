@@ -1,7 +1,7 @@
 API List (in alphabetical order)
 * [cloneObj](https://github.com/OrvilleChomer/orvObjLib/wiki/cloneObj()--:--Deep-Cloning) - does deep cloning of JavaScript object or array
 * [deserializeObj](https://github.com/OrvilleChomer/orvObjLib/wiki/deserializeObj-():-Deserialize-a-Serialized-Object) - deserializes a serialized object
-* deserializeJsonString -creates _deserialized_ object from a JSON string created from a serialized object
+* [deserializeJsonString](https://github.com/OrvilleChomer/orvObjLib/wiki/deserializeJsonString()-:-Creates-deserialized-object-from-a-JSON-string-created-from-a-serialized-object) -creates _deserialized_ object from a JSON string created from a serialized object
 * loadObjFromDb load an object from an indexedDb   **Not Implemented Yet**
 * merge  - merge values in one complex object into another complex object **Not Implemented Yet**
 * [parse](https://github.com/OrvilleChomer/orvObjLib/wiki/parse()-:-pass-in-the-JSON-from-a-serialized-object,-get-a-copy-of-Original-Object)  - pass in the JSON from a serialized object, and get back out a copy of the original object/array that was serialized
