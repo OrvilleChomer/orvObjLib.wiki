@@ -33,3 +33,6 @@ Also note that if you try to clone an actual DOM element, it will fail!
     
     orvObjLib.setCopyMethods(true);
     newObj = orvObjLib.cloneObj(existingObj);
+
+
+Back to [API List](https://github.com/OrvilleChomer/orvObjLib/wiki/API-List)
