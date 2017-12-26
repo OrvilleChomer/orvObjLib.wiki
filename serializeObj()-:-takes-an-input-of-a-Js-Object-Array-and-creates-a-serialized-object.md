@@ -5,3 +5,4 @@ It will ignore name references to DOM elements.
 By default it will ignore any methods that an object might have. You can turn this off though so that it will serialize the methods too!
 
     var orvObjLib = new OrvObjLib();
+    var serializedObj = orvObjLib.serializeObj(exitingObj); 
