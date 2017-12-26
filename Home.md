@@ -22,4 +22,11 @@ When you serialize a JavaScript object or array with this library, it creates a 
 * Finally, this object is formatted in such a way that we can use: JSON.stringify() on it without any problems!
 
 
-Deserialized Object Contents
+**Deserialized Object Contents**
+
+When you deserialize a _serialized object_, it creates a "Deserialized Object."  A few things about this object:
+* It is _not_ a copy of the original object!
+* You _can_ get a copy of the original object from its .output property!
+* This object is in a particular format.
+* It contains meta data about the deserialization process (including performance metrics).
+* Again, it's _output_ property will contain a copy of the original object that was serialized.
