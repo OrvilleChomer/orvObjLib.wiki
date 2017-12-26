@@ -18,7 +18,7 @@ When you serialize a JavaScript object or array with this library, it creates a 
 * It has a special format.
 * It contains meta data about the serialization process (like the start time, end time, and total time to process).
 * It contains shameless promotion values in the _shamelessSelfPromotionSection_ property!
-* Most importantly, it contains an indexed array which of command objects which can be used to recreate a copy of the original object! The serialization process generates these command objects.
+* Most importantly, it contains an indexed array of command objects which can be used to recreate a copy of the original object! The serialization process generates these command objects.
 * Finally, this object is formatted in such a way that we can use: JSON.stringify() on it without any problems!
 
 
