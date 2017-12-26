@@ -5,6 +5,8 @@ It does, if there is no _circular references_, if there are no multiple properti
 
 * This library allows you to serialize these sorts of object without any problems, and then convert them back to their original form.
 * It does not add anything extra to the _original_ or the _copy_.
+* It can optionally serialize any of an object's methods.
+* It does all this through the input object's entire object hierarchy. 
 
 
 [API List](https://github.com/OrvilleChomer/orvObjLib/wiki/API-List) - Get a breakdown of this library's API.
@@ -13,4 +15,3 @@ It does, if there is no _circular references_, if there are no multiple properti
 Serialized Object Contents
 
 Deserialized Object Contents
-
