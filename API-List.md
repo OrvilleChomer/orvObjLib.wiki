@@ -4,7 +4,7 @@ API List (in alphabetical order)
 * deserializeJsonString -creates _deserialized_ object from a JSON string created from a serialized object
 * loadObjFromDb load an object from an indexedDb   **Not Implemented Yet**
 * merge  - merge values in one complex object into another complex object **Not Implemented Yet**
-* parse  - pass in the JSON from a serialized object, and get back out a copy of the original object/array that was serialized
+* [parse](https://github.com/OrvilleChomer/orvObjLib/wiki/parse()-:-pass-in-the-JSON-from-a-serialized-object,-get-a-copy-of-Original-Object)  - pass in the JSON from a serialized object, and get back out a copy of the original object/array that was serialized
 * saveObjToDb - save an object to indexedDb with a key   **Not Implemented Yet**
 * [serializeObj](https://github.com/OrvilleChomer/orvObjLib/wiki/serializeObj()-:-takes-an-input-of-a-Js-Object-Array-and-creates-a-serialized-object) - takes an input of a Js Object/Array and creates a serialized object
 * setDbName - Overrides default indexedDb name   **Not Implemented Yet**
