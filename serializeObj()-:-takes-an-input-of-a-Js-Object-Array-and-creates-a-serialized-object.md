@@ -1,1 +1,1 @@
-You provide this method with a JavaScript object or array, and it will create a new "serialized" object which essentially generates a list of commands for the deserializeObj() method to perform to re-create the object or array.
+You provide this method with a JavaScript object or array, and it will create a new "serialized" object which essentially generates a list of commands for the deserializeObj() method to perform in order to re-create the object or array.
